@@ -1,0 +1,16 @@
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/23 11:41:09 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/23 11:41:10 WARN MacAddressUtil: Failed to find a usable hardware address from the network interfaces; using random bytes: 4f:95:73:14:f6:a7:28:eb
+26/12/23 11:41:24 WARN GarbageCollectionMetrics: To enable non-built-in garbage collector(s) List(G1 Concurrent GC), users should configure it(them) to spark.eventLog.gcMetrics.youngGenerationGarbageCollectors or spark.eventLog.gcMetrics.oldGenerationGarbageCollectors
+{"event": "dataset_complete", "batch_id": "supplied-202610", "dataset": "suppliers", "source_records": 250, "accepted_records": 250, "rejected_records": 0, "duplicate_records": 0}
+{"event": "dataset_complete", "batch_id": "supplied-202610", "dataset": "stores", "source_records": 30, "accepted_records": 30, "rejected_records": 0, "duplicate_records": 0}
+{"event": "dataset_complete", "batch_id": "supplied-202610", "dataset": "customers", "source_records": 12000, "accepted_records": 12000, "rejected_records": 0, "duplicate_records": 0}
+{"event": "dataset_complete", "batch_id": "supplied-202610", "dataset": "products", "source_records": 1200, "accepted_records": 1200, "rejected_records": 0, "duplicate_records": 0}
+{"event": "dataset_complete", "batch_id": "supplied-202610", "dataset": "product_updates", "source_records": 180, "accepted_records": 180, "rejected_records": 0, "duplicate_records": 0}
+{"event": "dataset_complete", "batch_id": "supplied-202610", "dataset": "sales", "source_records": 300500, "accepted_records": 299055, "rejected_records": 952, "duplicate_records": 493}
+{"event": "dataset_complete", "batch_id": "supplied-202610", "dataset": "inventory", "source_records": 50000, "accepted_records": 50000, "rejected_records": 0, "duplicate_records": 0}
+{"event": "dataset_complete", "batch_id": "supplied-202610", "dataset": "customer_activity", "source_records": 20000, "accepted_records": 20000, "rejected_records": 0, "duplicate_records": 0}
+{"event": "committed", "manifest": "/workspace/scratch/12258e7911cd/retailx-output/commits/54fcc9cbfd1003b9eb0b6b38acbdb34790eb7e7c78ed7c6abbb0956a2a7eee72.json"}
+/workspace/scratch/12258e7911cd/retailx-output/commits/54fcc9cbfd1003b9eb0b6b38acbdb34790eb7e7c78ed7c6abbb0956a2a7eee72.json
+Closing down clientserver connection

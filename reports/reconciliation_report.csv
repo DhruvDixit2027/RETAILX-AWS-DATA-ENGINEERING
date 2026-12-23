@@ -1,0 +1,10 @@
+dataset,source_records,accepted_records,rejected_records,duplicate_records
+suppliers,250,250,0,0
+stores,30,30,0,0
+customers,12000,12000,0,0
+products,1200,1200,0,0
+product_updates,180,180,0,0
+sales,300500,299055,952,493
+inventory,50000,50000,0,0
+customer_activity,20000,20000,0,0
+TOTAL,384160,382715,952,493
