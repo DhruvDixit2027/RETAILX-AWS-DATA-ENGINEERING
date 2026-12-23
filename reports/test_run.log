@@ -1,0 +1,25 @@
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/23 11:40:28 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/23 11:40:29 WARN MacAddressUtil: Failed to find a usable hardware address from the network interfaces; using random bytes: e2:ff:e2:69:b7:40:ff:31
+test_inventory_signed (test_data_quality.QualityTest.test_inventory_signed) ...
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socket.py:791: ResourceWarning: unclosed <socket.socket fd=8, family=2, type=1, proto=6, laddr=('127.0.0.1', 35068), raddr=('127.0.0.1', 41547)>
+self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_json_and_schema_drift (test_data_quality.QualityTest.test_json_and_schema_drift) ... ok
+test_sales_rules (test_data_quality.QualityTest.test_sales_rules) ...
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socket.py:791: ResourceWarning: unclosed <socket.socket fd=8, family=2, type=1, proto=6, laddr=('127.0.0.1', 37470), raddr=('127.0.0.1', 34843)>
+self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_duplicates_and_conflict (test_deduplication.DedupTest.test_duplicates_and_conflict) ...
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/socket.py:791: ResourceWarning: unclosed <socket.socket fd=8, family=2, type=1, proto=6, laddr=('127.0.0.1', 59684), raddr=('127.0.0.1', 40595)>
+self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_balanced (test_reconciliation.ReconciliationTest.test_balanced) ... ok
+test_unbalanced (test_reconciliation.ReconciliationTest.test_unbalanced) ... ok
+----------------------------------------------------------------------
+Ran 6 tests in 51.051s
+OK

@@ -1,0 +1,7 @@
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/23 11:43:59 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/23 11:44:00 WARN MacAddressUtil: Failed to find a usable hardware address from the network interfaces; using random bytes: 68:64:48:92:26:07:a3:c5
+{"event": "already_committed", "manifest": "/workspace/scratch/12258e7911cd/retailx-output/commits/54fcc9cbfd1003b9eb0b6b38acbdb34790eb7e7c78ed7c6abbb0956a2a7eee72.json"}
+/workspace/scratch/12258e7911cd/retailx-output/commits/54fcc9cbfd1003b9eb0b6b38acbdb34790eb7e7c78ed7c6abbb0956a2a7eee72.json
+Closing down clientserver connection
