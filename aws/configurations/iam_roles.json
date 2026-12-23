@@ -1,0 +1,24 @@
+[
+  {
+    "role": "RetailX_Glue_Service_Role",
+    "managed_policies": [
+      {
+        "PolicyName": "AWSGlueServiceRole",
+        "PolicyArn": "arn:aws:iam::aws:policy/service-role/AWSGlueServiceRole"
+      }
+    ]
+  },
+  {
+    "role": "RetailX_Lambda_Service_Role",
+    "managed_policies": [
+      {
+        "PolicyName": "AWSLambdaBasicExecutionRole",
+        "PolicyArn": "arn:aws:iam::aws:policy/service-role/AWSLambdaBasicExecutionRole"
+      }
+    ]
+  },
+  {
+    "role": "RetailX_StepFunctions_Service_Role",
+    "managed_policies": []
+  }
+]

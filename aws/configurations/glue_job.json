@@ -1,0 +1,25 @@
+{
+  "Name": "retailx-bronze-to-silver",
+  "Role": "arn:aws:iam::<AWS_ACCOUNT_ID>:role/service-role/AWSGluePowerUserRole",
+  "Command": {
+    "Name": "glueetl",
+    "ScriptLocation": "s3://<PROJECT_BUCKET>/scripts/retailx-bronze-to-silver.py",
+    "PythonVersion": "3"
+  },
+  "GlueVersion": "5.0",
+  "WorkerType": "G.1X",
+  "NumberOfWorkers": 2,
+  "Timeout": 20,
+  "MaxRetries": 0,
+  "ExecutionProperty": {
+    "MaxConcurrentRuns": 1
+  },
+  "DefaultArguments": {
+    "--job-bookmark-option": "job-bookmark-disable",
+    "--TempDir": "s3://aws-glue-assets-<AWS_ACCOUNT_ID>-ap-southeast-2/temporary/",
+    "--enable-metrics": "",
+    "--extra-py-files": "s3://actual-bucket/scripts/retailx_dependencies.zip,s3://retailx-data-engineering-2026/scripts/retailx_dependencies.zip,s3://<PROJECT_BUCKET>/scripts/retailx_dependencies.zip",
+    "--bronze": "s3://<PROJECT_BUCKET>/bronze/",
+    "--batch-id": "supplied-202610"
+  }
+}
