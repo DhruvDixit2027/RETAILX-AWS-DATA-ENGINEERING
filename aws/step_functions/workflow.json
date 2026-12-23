@@ -1,0 +1,51 @@
+{
+  "Comment": "RetailX Silver ETL orchestration",
+  "StartAt": "ValidateBatch",
+  "States": {
+    "ValidateBatch": {
+      "Type": "Choice",
+      "Choices": [
+        {
+          "Variable": "$.batch_id",
+          "StringEquals": "supplied-202610",
+          "Next": "RunSilverETL"
+        }
+      ],
+      "Default": "InvalidBatch"
+    },
+    "RunSilverETL": {
+      "Type": "Task",
+      "Resource": "arn:aws:states:::glue:startJobRun.sync",
+      "Parameters": {
+        "JobName": "retailx-bronze-to-silver",
+        "Arguments": {
+          "--batch-id.$": "$.batch_id"
+        }
+      },
+      "ResultPath": "$.glue_result",
+      "Catch": [
+        {
+          "ErrorEquals": [
+            "States.ALL"
+          ],
+          "ResultPath": "$.error",
+          "Next": "PipelineFailed"
+        }
+      ],
+      "Next": "SilverCompleted"
+    },
+    "SilverCompleted": {
+      "Type": "Succeed"
+    },
+    "InvalidBatch": {
+      "Type": "Fail",
+      "Error": "InvalidBatch",
+      "Cause": "Batch is not approved for this workflow"
+    },
+    "PipelineFailed": {
+      "Type": "Fail",
+      "Error": "RetailXPipelineFailed",
+      "Cause": "Silver ETL failed. Review Glue and execution logs."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "retailx_daily_etl_workflow",
+  "type": "STANDARD",
+  "roleArn": "arn:aws:iam::<AWS_ACCOUNT_ID>:role/RetailX_StepFunctions_Service_Role",
+  "loggingConfiguration": {
+    "level": "ALL",
+    "includeExecutionData": false,
+    "destinations": [
+      {
+        "cloudWatchLogsLogGroup": {
+          "logGroupArn": "arn:aws:logs:ap-southeast-2:<AWS_ACCOUNT_ID>:log-group:/aws/vendedlogs/states/retailx_daily_etl_workflow:*"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "LambdaFunctionConfigurations": [
+    {
+      "Id": "RetailXBatchReadyTrigger",
+      "LambdaFunctionArn": "arn:aws:lambda:ap-southeast-2:<AWS_ACCOUNT_ID>:function:retailx_s3_etl_trigger",
+      "Events": [
+        "s3:ObjectCreated:*"
+      ],
+      "Filter": {
+        "Key": {
+          "FilterRules": [
+            {
+              "Name": "Prefix",
+              "Value": "raw/_ready/"
+            },
+            {
+              "Name": "Suffix",
+              "Value": "supplied-202610.ready.json"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

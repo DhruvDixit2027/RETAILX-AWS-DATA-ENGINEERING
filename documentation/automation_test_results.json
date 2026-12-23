@@ -1,0 +1,53 @@
+{
+  "manual_success": {
+    "execution": "silver-test-1798032866",
+    "status": "SUCCEEDED",
+    "error": null,
+    "started": "2026-12-23 13:34:27.508000+00:00",
+    "stopped": "2026-12-23 13:36:23.934000+00:00"
+  },
+  "invalid_batch": {
+    "execution": "invalid-test-1798032878",
+    "status": "FAILED",
+    "error": "InvalidBatch",
+    "started": "2026-12-23 13:34:38.914000+00:00",
+    "stopped": "2026-12-23 13:34:38.969000+00:00"
+  },
+  "automatic_success": {
+    "execution": "batch-supplied-202610",
+    "status": "SUCCEEDED",
+    "error": null,
+    "started": "2026-12-23 13:40:38.805000+00:00",
+    "stopped": "2026-12-23 13:42:50.232000+00:00"
+  },
+  "monitoring_test": {
+    "execution": "monitoring-test-1798033568",
+    "status": "FAILED",
+    "error": "InvalidBatch",
+    "started": "2026-12-23 13:46:09.287000+00:00",
+    "stopped": "2026-12-23 13:46:09.333000+00:00"
+  },
+  "duplicate_test": {
+    "results": [
+      {
+        "status": "ALREADY_EXISTS"
+      }
+    ]
+  },
+  "glue_recovery": {
+    "status": "SUCCEEDED",
+    "duration_seconds": 85,
+    "error": null
+  },
+  "commits": [
+    {
+      "key": "curated/commits/cec5b46c9980246646e965328d18b5352544a4c54ae3a4edc29c946e7c5391e1.json",
+      "size": 12683,
+      "last_modified": "2026-12-23 07:31:28+00:00"
+    }
+  ],
+  "billing_budget_check": {
+    "status": "ACCESSIBLE",
+    "budgets_returned": 1
+  }
+}

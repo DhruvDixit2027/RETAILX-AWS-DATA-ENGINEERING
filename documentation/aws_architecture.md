@@ -1,33 +1,20 @@
 
 # RetailX AWS Architecture
 
-## Data flow
+## Verified Silver workflow
 
 Source files -> S3 Raw -> S3 Bronze
--> Glue PySpark -> Silver and Quarantine
--> Gold Warehouse -> Glue Catalog -> Athena
+-> Glue PySpark -> Silver and Quarantine -> Athena
 
-## Planned automation
+Verified batch-ready marker -> S3 Event -> Lambda
+-> Step Functions -> Glue ETL -> Committed Silver output
 
-S3 Batch Ready Event -> Lambda
--> Step Functions -> Glue Jobs
--> Reconciliation -> Gold -> CloudWatch
+CloudWatch monitoring configured.
 
-## Completed
-- AWS basic service access checks
-- S3 infrastructure and ingestion
-- IAM roles
-- Glue job initial execution
-- Silver Catalog and Athena workgroup
-- Local fallback Silver integration
-- Silver record count verification
+## Current limitation
+Automation is restricted to the supplied October batch.
+Gold processing, reconciliation gate, future batch support
+and actual schema variation testing are not automated yet.
 
-## Pending
-- Gold warehouse integration
-- Lambda and Step Functions execution
-- CloudWatch monitoring configuration
-- Controlled failure and recovery tests
-- End-to-end automation and rerun evidence
-
-AWS account and bucket identifiers are parameterized
-in exported configurations.
+## Planned final flow
+Verified Silver -> Gold warehouse -> Glue Catalog -> Athena

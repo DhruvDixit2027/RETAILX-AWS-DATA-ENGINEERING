@@ -1,28 +1,24 @@
 
-# AWS Glue Deployment
+# AWS Glue Deployment and Recovery
 
 Job: retailx-bronze-to-silver
 
-- Glue version: 5.0
-- Language: Python / PySpark
-- Worker type: G.1X
-- Workers: 2
-- Timeout: 20 minutes
-- Maximum concurrent runs: 1
-- Job bookmarks: Disabled
-- Batch: supplied-202610
+Glue 5.0, Python/PySpark, G.1X, 2 workers.
+Timeout: 20 minutes. Max concurrent runs: 1.
+Job bookmarks disabled; application manages snapshot identity.
 
-## Initial execution evidence
-Status: SUCCEEDED
-Execution duration: 160 seconds
+Initial successful run: 160 seconds.
 
-## Databases
-- retailx_silver_db: Original AWS Silver output
-- retailx_silver_local_db: Local fallback snapshot
-- retailx_dwh: Gold warehouse database
+## Incident
+Glue launch failed due to incorrect dependency paths,
+an incorrect script reference and incorrect job arguments.
 
-Original committed snapshot preserved.
-The local fallback is not claimed as an AWS Glue run.
+## Resolution
+Restored the project IAM role, run_etl.py,
+retailx_dependency.zip and correct --output argument.
 
-Current configuration exported under
-aws/configurations/glue_job.json.
+Recovery execution: SUCCEEDED in 85 seconds.
+
+Original commit manifest was preserved during rerun.
+
+See configurations/glue_job.json for corrected settings.
